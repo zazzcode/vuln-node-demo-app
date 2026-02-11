@@ -1,0 +1,13 @@
+{
+  "name": "vuln-demo-app",
+  "version": "1.0.0",
+  "description": "Intentionally vulnerable demo app for testing AI-powered penetration testing tools like Shannon",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "sql.js": "^1.12.0"
+  }
+}
